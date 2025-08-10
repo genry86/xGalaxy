@@ -1,0 +1,51 @@
+# Xcode
+*.xcworkspace
+!default.xcworkspace
+xcuserdata/
+DerivedData/
+build/
+*.moved-aside
+*.xcuserstate
+*.xcodeproj/project.xcworkspace/xcuserdata
+
+# SwiftPM
+.swiftpm
+.build/
+
+# SwiftUI previews
+*.preview-thumbnails
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Firebase Crashlytics
+*.dSYM.zip
+*.dSYM
+
+# Other
+.DS_Store
+*.orig
+*.log
+*.env
+*.xcconfig.local
+
+# Xcode cloud
+.xcscmblueprint
+
+# SPM binary cache
+Artifacts.xcarchive
+
+# CoreData (optional, if using migration logs)
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
